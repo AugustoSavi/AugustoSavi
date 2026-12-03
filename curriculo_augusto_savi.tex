@@ -1,0 +1,179 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[brazilian]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Augusto Savi} \\ \vspace{2pt}
+    \large Senior Java Developer \textbar\ AWS \textbar\ GCP \\ \vspace{2pt}
+    \small Criciúma, Santa Catarina, Brasil \textbar\ +55 48 99868-5622 \textbar\ 
+    \href{mailto:augustosavijobs@gmail.com}{\underline{augustosavijobs@gmail.com}} \\
+    \small \href{https://www.linkedin.com/in/augustosavi}{\underline{linkedin.com/in/augustosavi}} \textbar\ 
+    \href{https://augustosavi.com}{\underline{augustosavi.com}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Resumo Profissional}
+\small{Engenheiro de software Java s\^enior, graduado em Ci\^encia da Computa\c{c}\~ao pela UNESC, com experi\^encia em solu\c{c}\~oes cloud-native, sistemas banc\'arios e administra\c{c}\~ao p\'ublica. Atua na evolu\c{c}\~ao de microsservi\c{c}os escal\'aveis e seguros, integra\c{c}\~oes ass\'incronas, observabilidade, CI/CD e padr\~oes como DDD, BFF, Clean Architecture e API First.}
+\vspace{-8pt}
+
+%-----------SKILLS-----------
+\section{Compet\^encias T\'ecnicas}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Back-end}{: Java 8--25, Spring, APIs REST, Apache Camel, OpenAPI/Swagger} \\
+     \textbf{Arquitetura}{: Microsservi\c{c}os, DDD, SOLID, Clean Architecture, API First, Event-driven, BFF} \\
+     \textbf{Cloud e dados}{: AWS, Google Cloud Platform (GCP), MySQL, bancos relacionais e n\~ao relacionais} \\
+     \textbf{Qualidade e opera\c{c}\~ao}{: Testes automatizados, Testes unit\'arios e de integra\c{c}\~ao, CI/CD, Datadog, Kafka, PubSub, Git, code review} \\
+    }}
+ \end{itemize}
+ \vspace{-14pt}
+
+%-----------EXPERIENCE-----------
+\section{Experi\^encia Profissional}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {FCamara}{Nov. 2025 -- Atual}
+      {Senior Java Software Engineer}{S\~ao Paulo, Brasil}
+      \resumeItemListStart
+        \resumeItem{Desenvolvimento e evolu\c{c}\~ao de sistemas banc\'arios para jornadas PIX e TED, gest\~ao transacional e investimentos, em arquitetura de microsservi\c{c}os.}
+        \resumeItem{Constru\c{c}\~ao e manuten\c{c}\~ao de APIs REST e servi\c{c}os Spring em Java 8--25, integra\c{c}\~oes ass\'incronas e orquestra\c{c}\~oes com Apache Camel e MySQL.}
+        \resumeItem{Implementa\c{c}\~ao de testes, documenta\c{c}\~ao OpenAPI/Swagger e observabilidade com Datadog (m\'etricas, tracing, dashboards e alertas).}
+        \resumeItem{Integra\c{c}\~ao via API Gateway Layer 7 e participa\c{c}\~ao em code reviews, defini\c{c}\~oes arquiteturais e estrat\'egias t\'ecnicas multidisciplinares.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Betha Sistemas}{Dez. 2020 -- Nov. 2025}
+      {Arquiteto de Sistema}{Crici\'uma, Santa Catarina, Brasil}
+      \resumeItemListStart
+        \resumeItem{Atuou como Arquiteto de Sistema (out. 2024--nov. 2025), Analista de Arquitetura (jul. 2024--out. 2024), Analista de Sistemas (abr. 2022--jul. 2024), Programador de Sistemas (jun. 2021--abr. 2022) e Assistente de Desenvolvimento (dez. 2020--jun. 2021).}
+        \resumeItem{Defini\c{c}\~ao e evolu\c{c}\~ao de solu\c{c}\~oes cloud-native e sistemas modulares, aplicando DDD, API First, arquitetura orientada a eventos e microsservi\c{c}os.}
+        \resumeItem{Produ\c{c}\~ao de artefatos e documenta\c{c}\~ao t\'ecnica; apoio a pipelines CI/CD, versionamento e decis\~oes de tecnologia com produto, desenvolvimento, infraestrutura e neg\'ocio.}
+        \resumeItem{Desenvolvimento full stack para administra\c{c}\~ao p\'ublica, testes automatizados, treinamento t\'ecnico e moderniza\c{c}\~ao de mon\'olitos para microsservi\c{c}os.}
+        \resumeItem{Avalia\c{c}\~ao de solu\c{c}\~oes, integra\c{c}\~ao com dispositivos de reconhecimento facial e aplica\c{c}\~ao de engenharia de prompts.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Tecsul Sistemas}{Out. 2019 -- Nov. 2020}
+      {Analista de Suporte de Sistemas}{Crici\'uma, Santa Catarina, Brasil}
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------EDUCATION-----------
+\section{Forma\c{c}\~ao Acad\^emica}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidade do Extremo Sul Catarinense (UNESC)}{Jun. 2017 -- Jul. 2023}
+      {Bacharelado em Ci\^encia da Computa\c{c}\~ao}{Crici\'uma, Santa Catarina, Brasil}
+  \resumeSubHeadingListEnd
+
+\end{document}
+
+
